@@ -20,4 +20,4 @@
 Запустить exe на рабочем столе
 со временем инструкция может изменяться
 ## Авторы
-* **Шорина В.М.** - *Initial work* - [OrganizerApp]((https://github.com/ValShor/OrganizerApp)
+* **Шорина В.М.** - *Initial work* - [OrganizerApp](https://github.com/ValShor/OrganizerApp)
