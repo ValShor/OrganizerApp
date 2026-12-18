@@ -1,0 +1,55 @@
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.exe.config
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.exe
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.pdb
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.AssemblyReference.cache
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Properties.Resources.resources
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.GenerateResource.cache
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.CoreCompileInputs.cache
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.exe
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.pdb
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Forms.MainForm.resources
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\bin\Debug\Forms\OrgDataBase.mdf
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\bin\Debug\Forms\OrgDataBase_log.ldf
+C:\Users\Misha\Desktop\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.exe.config
+X:\Разработка ПО\OrginizerApp\OrginizerApp\bin\Debug\Forms\OrgDataBase.mdf
+X:\Разработка ПО\OrginizerApp\OrginizerApp\bin\Debug\Forms\OrgDataBase_log.ldf
+X:\Разработка ПО\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.exe.config
+X:\Разработка ПО\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.exe
+X:\Разработка ПО\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.pdb
+X:\Разработка ПО\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.AssemblyReference.cache
+X:\Разработка ПО\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.exe.config
+X:\Разработка ПО\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Forms.MainForm.resources
+X:\Разработка ПО\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Properties.Resources.resources
+X:\Разработка ПО\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.GenerateResource.cache
+X:\Разработка ПО\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.CoreCompileInputs.cache
+X:\Разработка ПО\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.exe
+X:\Разработка ПО\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.pdb
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\Forms\OrgDataBase.mdf
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\Forms\OrgDataBase_log.ldf
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.exe.config
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.exe
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.pdb
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.AssemblyReference.cache
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.exe.config
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Forms.MainForm.resources
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Properties.Resources.resources
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.GenerateResource.cache
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.CoreCompileInputs.cache
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.exe
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.pdb
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Forms.AddEditEvent.resources
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\Forms\OrgDataBase.mdf
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\Forms\OrgDataBase_log.ldf
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.exe.config
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.exe
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\bin\Debug\OrginizerApp.pdb
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.AssemblyReference.cache
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Forms.AddEditEvent.resources
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Forms.MainForm.resources
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Properties.Resources.resources
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.GenerateResource.cache
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.csproj.CoreCompileInputs.cache
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.exe
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.pdb
+X:\Разработка ПО\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Forms.AddEditContactForm.resources
+C:\Users\Misha\Desktop\Работа\Колледж\3 курс\OrginizerApp\OrginizerApp\OrginizerApp\obj\Debug\OrginizerApp.Forms.AddEditContactForm.resources
